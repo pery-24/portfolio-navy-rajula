@@ -1,0 +1,566 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #fff8f0;
+  color: #222;
+}
+
+/* African-Inspired Color Palette */
+:root {
+  --main-bg: #fff8f0;
+  --primary-color: #d97706;   /* Burnt Orange */
+  --accent-color: #065f46;    /* Deep Green */
+  --highlight-color: #facc15; /* Mustard Yellow */
+  --text-dark: #1c1c1c;
+  --text-light: #fff;
+}
+
+/* Container Style */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+}
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+              url('https://i.imgur.com/FP0M7sM.jpg'); 
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 5rem 2rem;
+  text-align: center;
+  border-bottom: 4px solid #e67300;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #ffd700;
+  text-shadow: 2px 2px 4px #000;
+}
+
+
+/* Navigation Bar */
+.navbar {
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  border-bottom: 2px solid #e67300;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffd700;
+  font-family: 'Georgia', serif;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #e67300;
+}
+/* Fix for anchor links being hidden behind the navbar */
+html {
+  scroll-padding-top: 80px; 
+  scroll-behavior: smooth;
+}
+.hero-section {
+  background-image: url('images/african-pattern.jpg'); 
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6); 
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #f7c04a;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  color: #ffd700;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: #f0f0f0;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-button {
+  background-color: #c96f17;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #a8570e;
+}
+.about-section {
+  background-color: #fff9f0;
+  color: #2c2c2c;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #c96f17;
+  font-weight: bold;
+}
+
+.intro {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  font-weight: 500;
+  color: #444;
+}
+
+.about-details {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: #555;
+}
+.education-section {
+  background-color: #f0f4ff;
+  padding: 80px 20px;
+  text-align: center;
+  color: #1c1c1c;
+}
+
+.education-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.education-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #3b5998;
+  font-weight: bold;
+}
+
+.school {
+  background-color: #ffffff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.school h3 {
+  font-size: 1.5rem;
+  color: #c96f17;
+  margin-bottom: 5px;
+}
+
+.school p {
+  margin: 5px 0;
+  font-size: 1.05rem;
+  color: #444;
+}
+
+.edu-year {
+  display: block;
+  font-size: 0.95rem;
+  color: #777;
+  margin-top: 8px;
+}
+
+.skills-section {
+  background-image: url('https://www.transparenttextures.com/patterns/asfalt-light.png'); /* light African texture */
+  background-color: #fff7f0;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.skills-header h2 {
+  font-size: 2.5rem;
+  color: #d66e1f;
+  margin-bottom: 10px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.skills-header p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.skills-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.skill-box {
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.07);
+  background-color: #fff;
+  border: 3px solid #d66e1f;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.skill-box:hover {
+  transform: translateY(-8px);
+}
+
+.skill-box h3 {
+  font-size: 1.5rem;
+  color: #1c1c1c;
+  border-bottom: 2px dashed #d66e1f;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.skill-box ul {
+  list-style-type: '🟡 ';
+  padding-left: 1rem;
+}
+
+.skill-box li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #333;
+}
+
+#projects {
+  background-color: #f9f3ef;
+  background-image: url('https://www.transparenttextures.com/patterns/pw-maze-white.png'); /* African-style pattern */
+  background-size: cover;
+  padding: 80px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  color: #1f1f1f;
+}
+
+#projects h2 {
+  font-size: 2.8rem;
+  color: #a53700;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+  border-bottom: 4px solid #ff914d;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.project-box {
+  background-color: #fff7f2;
+  border-radius: 18px;
+  padding: 30px;
+  margin: 30px auto;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-left: 8px solid #ff914d;
+  transition: transform 0.3s ease;
+}
+
+.project-box:hover {
+  transform: translateY(-5px);
+  background-color: #fff2e1;
+}
+
+.project-box h3 {
+  font-size: 1.8rem;
+  color: #5a2c00;
+  border-left: 5px solid #ffa500;
+  padding-left: 12px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.project-box ul {
+  list-style-type: none;
+  padding-left: 0;
+  text-align: left;
+}
+
+.project-box ul li {
+  margin-bottom: 20px;
+  padding-left: 10px;
+}
+
+.project-box ul li strong {
+  font-size: 1.2rem;
+  color: #7b2e00;
+}
+
+.project-box ul li em {
+  display: block;
+  margin-top: 6px;
+  font-style: italic;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+#gallery {
+  background-color: #fceee0;
+  padding: 80px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background-image: url('https://www.transparenttextures.com/patterns/brick-wall.png'); /* African feel */
+  background-size: cover;
+}
+
+#gallery h2 {
+  font-size: 2.8rem;
+  color: #c14400;
+  margin-bottom: 50px;
+  border-bottom: 4px solid #ffa94d;
+  display: inline-block;
+  padding-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border: 6px solid #fff;
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+}
+.gallery-item img {
+  width: 100%;
+  max-width: 300px;   /* Limits max width */
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border: 5px solid #d4a373;
+  transition: transform 0.3s ease;
+}
+
+
+#funfacts {
+  background-color: #fff8f0;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('https://www.transparenttextures.com/patterns/asfalt-dark.png'); /* add tribal feel */
+  background-blend-mode: lighten;
+}
+
+#funfacts h2 {
+  font-size: 2.5rem;
+  color: #8d3c00;
+  margin-bottom: 40px;
+  border-bottom: 3px dashed #ffb347;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.facts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.fact-card {
+  background-color: #ffefd5;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: 500;
+  border-left: 6px solid #f68026;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+#vision {
+  padding: 40px 20px;
+  background-color: #fffbe6;
+  text-align: center;
+}
+
+.vision-image img {
+  width: 90%;
+  max-width: 800px;
+  border-radius: 14px;
+  margin-top: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.caption {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #444;
+  font-style: italic;
+}
+
+
+
+#contact {
+  background-color: #fff7f0;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 2.5em;
+  color: #3b2e2e;
+  margin-bottom: 10px;
+}
+
+.contact-intro {
+  font-style: italic;
+  margin-bottom: 30px;
+  color: #663300;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  text-align: left;
+  font-size: 1.1em;
+  color: #3b2e2e;
+  flex: 1;
+  min-width: 250px;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #cc9966;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.contact-form button {
+  background-color: #cc5500;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #994400;
+}
+
+.site-footer {
+  background-color: #3b2e2e;
+  color: #fff7f0;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 1em;
+  font-family: 'Segoe UI', sans-serif;
+  border-top: 5px solid #cc5500;
+}
+.about-photo {
+  width: 250px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  margin: 20px auto;
+  display: block;
+  border: 5px solid #d4a373; /* A warm African-inspired tone */
+  background-color: #fffaf0;
+}
+
+
